@@ -1,0 +1,26 @@
+* { box-sizing: border-box; font-family: 'Inter', sans-serif; }
+body, html { margin: 0; padding: 0; height: 100%; background: #0f172a; color: #f8fafc; overflow: hidden; }
+
+.lab-container { display: flex; height: 100vh; }
+
+.sidebar { width: 320px; background: #1e293b; padding: 25px; display: flex; flex-direction: column; gap: 18px; border-right: 2px solid #334155; z-index: 10; }
+h2 { color: #38bdf8; font-size: 1.4rem; margin: 0 0 10px 0; letter-spacing: 1px; text-align: center; }
+
+.input-block { display: flex; flex-direction: column; gap: 8px; }
+label { font-size: 0.85rem; color: #94a3b8; font-weight: 500; }
+
+input[type="range"] { accent-color: #38bdf8; cursor: pointer; }
+select { padding: 8px; border-radius: 6px; background: #334155; color: white; border: 1px solid #475569; }
+
+.options { background: #0f172a; padding: 12px; border-radius: 8px; display: flex; flex-direction: column; gap: 10px; font-size: 0.85rem; }
+
+#fireBtn { background: #10b981; color: white; border: none; padding: 14px; border-radius: 8px; font-weight: 700; cursor: pointer; transition: 0.2s; }
+#fireBtn:hover { background: #059669; transform: translateY(-2px); }
+#resetBtn { background: #ef4444; color: white; border: none; padding: 10px; border-radius: 8px; cursor: pointer; }
+
+.sim-area { flex: 1; position: relative; background: radial-gradient(circle at center, #1e293b 0%, #020617 100%); }
+.data-board { position: absolute; top: 20px; left: 20px; display: flex; gap: 20px; pointer-events: none; }
+.stat { background: rgba(15, 23, 42, 0.85); padding: 12px 20px; border-radius: 10px; border-bottom: 3px solid #38bdf8; min-width: 140px; }
+.stat b { color: #38bdf8; font-size: 1.2rem; display: block; }
+
+canvas { display: block; width: 100%; height: 100%; }
